@@ -37,7 +37,7 @@ export const projectGroups: ProjectGroup[] = [
         meta: 'Supervised by Professor Daniel Andrei, Grade: A',
         description:
           "Firms in the CAC 40, France's largest Stock Index, generate more than 80% of their revenue aborad. This paper thus questionned the relationship betwene national french indicators and the performance of the Index and its firms, raising the possibilities of a potential disconnection.",
-        href: '/Elias Lechevallier FINE 547 Research Paper  (5).pdf',
+        href: '/Wesbite_FINE547.pdf',
         featured: true,
         image: '/images/fine_547.png',
       },
