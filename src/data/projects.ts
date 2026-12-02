@@ -69,7 +69,7 @@ export const projectGroups: ProjectGroup[] = [
         meta: ' Professor Ruibang Luo',
         description:
           'Engaged in descriptive analysis of the six biggest Asian economies - including their trends and drivers - and studied their exposure to commodities in the context of the 2026 energy crisis.',
-        href: 'HKU_DataScience/3036675954_Elias Lechevallier_3_Asian Economies Outlook_20 copy.pdf',
+        href: '/HKU_DataScience/3036675954_Elias Lechevallier_3_Asian Economies Outlook_20 copy.pdf',
         image: '/images/data_science.png',
         featured: true,
       },
@@ -80,7 +80,7 @@ export const projectGroups: ProjectGroup[] = [
         meta: 'Economics and Finance',
         description:
           'Developed an ARIMAX time series model to value the AUD/USD exchange rate, using a broad range of macroeconomic and finacial indicators, and produced forecasts',
-        href: 'RPC GM Team 2 (1).pdf',
+        href: '/RPC GM Team 2 (1).pdf',
         featured: true,
         image: '/images/rpc.png',
       }, 
@@ -97,7 +97,7 @@ export const projectGroups: ProjectGroup[] = [
         meta: 'Economics and Finance',
         description:
           'Following an analysis of the Finnish economy and the biodervsity investment landscape, we developed a strategy for Finland to create a fund conciling growth and biodiversity protection. ',
-        href: 'EK Square Capital copy.pdf',
+        href: '/EK Square Capital copy.pdf',
         featured: true,
         image: '/images/mipc.png',
       },
@@ -108,7 +108,7 @@ export const projectGroups: ProjectGroup[] = [
         meta: 'Economics and Finance',
         description:
           'We proposed an investment in a Swiss Aerospace company based on macroeconomic factors of higher tensions driving investments in the defense sector, and following a strategy of vertical integration within the company.',
-        href: 'Stock Pitch competition 2025 copy.pdf',
+        href: '/Stock Pitch competition 2025 copy.pdf',
         featured: true,
         image: '/images/mic.png',
       },
